@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Acupunctură</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f8fb;
+            margin: 20px;
+        }
+        h1 {
+            color: #2c6e49;
+        }
+        h2 {
+            color: #4c956c;
+        }
+        p {
+            line-height: 1.6;
+        }
+        img {
+            max-width: 100%;
+            border: 2px solid #ccc;
+            margin-top: 10px;
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Acupunctură</h1>
+
+    <h2>Ce este acupunctura?</h2>
+    <p>
+        Acupunctura este o metodă terapeutică tradițională chineză care implică introducerea unor ace foarte fine în anumite puncte ale corpului.
+        Această tehnică este folosită pentru a echilibra energia corpului și pentru a trata diverse afecțiuni.
+    </p>
+
+    <h2>Beneficii</h2>
+    <ul>
+        <li>Reducerea durerii</li>
+        <li>Îmbunătățirea circulației</li>
+        <li>Reducerea stresului și anxietății</li>
+        <li>Susținerea sistemului imunitar</li>
+    </ul>
+
+    <h2>Cum funcționează?</h2>
+    <p>
+        Conform medicinei tradiționale chineze, energia vitală (Qi) circulă prin corp pe anumite meridiane.
+        Blocajele în acest flux pot cauza boli, iar acupunctura ajută la restabilirea echilibrului.
+    </p>
+
+    <h2>Captură de ecran</h2>
+    <p>Mai jos trebuie să inserezi captura de ecran a paginii deschise în browser:</p>
+
+    <img src="screenshot.png" alt="Captură de ecran a paginii web">
+
+</div>
+
+</body>
+</html>
